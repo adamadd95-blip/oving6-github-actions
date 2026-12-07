@@ -1,2 +1,2 @@
-project = "iac-dev"
+project  = "iac-dev"
 location = "norwayeast"

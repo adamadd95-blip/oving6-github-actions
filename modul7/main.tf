@@ -16,6 +16,7 @@ provider "azurerm" {
 }
 
 # modul7 pipeline test
+# apply-prod test
 
 resource "azurerm_resource_group" "main" {
   name     = "${var.project}-rg"

@@ -15,6 +15,8 @@ provider "azurerm" {
   features {}
 }
 
+# modul7 pipeline test
+
 resource "azurerm_resource_group" "main" {
   name     = "${var.project}-rg"
   location = var.location
